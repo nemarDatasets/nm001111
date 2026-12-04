@@ -1,0 +1,39 @@
+{
+  "Name": "EEG Dataset for 'Cortical Tracking of Surprisal during Continuous Speech Comprehension'",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Weissbart, Hugo",
+    "Kandylaki, Katerina",
+    "Reichenbach, Tobias",
+    "Bollens L",
+    "Accou B",
+    "Gillis M",
+    "Verheijen W",
+    "hamme HV",
+    "Francart T"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.7086167",
+      "URL": "https://zenodo.org/record/7775260"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Before commencing the EEG experiments, participants read and signed an informed consent form approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. This study was approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. informed consent to participate All participants read and signed an informed consent form approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. (10.21203/rs.3.rs-3397581/v1, Ethics statement)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/record/7775260",
+    "https://doi.org/10.21203/rs.3.rs-3397581/v1"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
