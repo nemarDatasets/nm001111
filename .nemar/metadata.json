@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Dataset for 'Cortical Tracking of Surprisal during Continuous Speech Comprehension'",
+  "description": "A BIDS-formatted EEG dataset of 13 participants listening to continuous speech from an audiobook, originally released to study cortical tracking of word surprisal during speech comprehension. It comprises 195 EEG recordings acquired at 1000 Hz with a Brain Products system. This deposit is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 1000 Hz while participants listened to an audiobook. Participants gave informed consent under KU Leuven ethics approval S57102. The original data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Weissbart, Hugo": {},
     "Kandylaki, Katerina": {},
@@ -12,6 +17,26 @@
     "hamme HV": {},
     "Francart T": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "speech comprehension"
+    },
+    {
+      "term": "continuous speech"
+    },
+    {
+      "term": "surprisal"
+    },
+    {
+      "term": "cortical tracking"
+    },
+    {
+      "term": "audiobook"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.7086167",
@@ -44,14 +69,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "EEG Dataset for 'Cortical Tracking of Surprisal during Continuous Speech Comprehension'",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "7.27 GB (392 files)"
   ],
@@ -62,29 +84,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
-  ],
-  "description": "EEG recordings from 13 participants listening to a continuous audiobook, collected to study cortical tracking of word surprisal during natural speech comprehension. The dataset contains 195 EEG recordings sampled at 1000 Hz with a Brain Products system. It is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products system while participants listened to an audiobook. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "speech comprehension"
-    },
-    {
-      "term": "surprisal"
-    },
-    {
-      "term": "continuous speech"
-    },
-    {
-      "term": "cortical tracking"
-    },
-    {
-      "term": "audiobook"
-    }
+    ".vmrk",
+    ".yml"
   ],
   "source_hash": "539d09bf11d833935d4afbd231648df6643e4d992d3bb83848fbbae85173cd96"
 }
