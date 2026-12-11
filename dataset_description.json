@@ -3,15 +3,9 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Weissbart, Hugo",
-    "Kandylaki, Katerina",
-    "Reichenbach, Tobias",
-    "Bollens L",
-    "Accou B",
-    "Gillis M",
-    "Verheijen W",
-    "hamme HV",
-    "Francart T"
+    "Hugo Weissbart",
+    "Katerina Kandylaki",
+    "Tobias Reichenbach"
   ],
   "GeneratedBy": [
     {
@@ -22,18 +16,19 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.7086167",
-      "URL": "https://zenodo.org/record/7775260"
+      "DOI": "10.5281/zenodo.7775260",
+      "Version": "2.0.0",
+      "URL": "https://zenodo.org/records/7775260"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "Before commencing the EEG experiments, participants read and signed an informed consent form approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. This study was approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. informed consent to participate All participants read and signed an informed consent form approved by the Medical Ethics Committee UZ KU Leuven/Research (KU Leuven, Belgium) with reference S57102. (10.21203/rs.3.rs-3397581/v1, Ethics statement)"
+    "The experimental procedures were approved by the Imperial College Research Ethics Committee. All participating volunteers provided written informed consent prior to the experiment. (Weissbart et al., 2020, Journal of Cognitive Neuroscience, doi:10.1162/jocn_a_01467)"
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/record/7775260",
-    "https://doi.org/10.21203/rs.3.rs-3397581/v1"
+    "https://doi.org/10.5281/zenodo.7775260",
+    "https://doi.org/10.1162/jocn_a_01467"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite Zenodo v2.0.0 (Weissbart, H., Kandylaki, K., & Reichenbach, T., https://doi.org/10.5281/zenodo.7775260, Version 2.0.0) and Weissbart, H., Kandylaki, K. D., & Reichenbach, T. (2020), \"Cortical Tracking of Surprisal during Continuous Speech Comprehension\", Journal of Cognitive Neuroscience 32(1):155-166 (https://doi.org/10.1162/jocn_a_01467)."
 }

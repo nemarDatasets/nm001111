@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for 'Cortical Tracking of Surprisal during Continuous Speech Comprehension'",
-  "description": "A BIDS-formatted EEG dataset of 13 participants listening to continuous speech from an audiobook, originally released to study cortical tracking of word surprisal during speech comprehension. It comprises 195 EEG recordings acquired at 1000 Hz with a Brain Products system. This deposit is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 1000 Hz while participants listened to an audiobook. Participants gave informed consent under KU Leuven ethics approval S57102. The original data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "A BIDS-formatted EEG dataset of 13 participants listening to continuous speech from an audiobook, archived in Zenodo v2.0.0 (10.5281/zenodo.7775260) accompanying Weissbart, Kandylaki, & Reichenbach (2020, Journal of Cognitive Neuroscience, 10.1162/jocn_a_01467). Comprises 195 EEG recordings (13 participants x 15 audiobook story trials) recorded at 1000 Hz with a Brain Products system.",
+  "methods_description": "64-channel scalp EEG was recorded at 1000 Hz with a Brain Products system while 13 participants listened to 15 continuous audiobook story segments (AUNP01-08, BROP01-03, FLOP01-04). Experimental procedures were approved by the Imperial College Research Ethics Committee with written informed consent from all volunteers. The 13 per-subject HDF5 archives in Zenodo v2.0.0 were aligned per stimulus trial and segmented into 195 BIDS BrainVision recordings using MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
@@ -28,13 +28,7 @@
   "authors": {
     "Weissbart, Hugo": {},
     "Kandylaki, Katerina": {},
-    "Reichenbach, Tobias": {},
-    "Bollens L": {},
-    "Accou B": {},
-    "Gillis M": {},
-    "Verheijen W": {},
-    "hamme HV": {},
-    "Francart T": {}
+    "Reichenbach, Tobias": {}
   },
   "keywords": [
     {
@@ -58,14 +52,14 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.7086167",
+      "identifier": "10.5281/zenodo.7775260",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "10.21203/rs.3.rs-3397581/v1",
+      "identifier": "10.1162/jocn_a_01467",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001111",

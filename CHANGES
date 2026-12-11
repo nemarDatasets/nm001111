@@ -1,2 +1,8 @@
+1.0.1 2026-12-11
+  - Pinned SourceDatasets, sourcedata/README, .nemar/metadata.json, and README to Zenodo v2.0.0 exact version DOI 10.5281/zenodo.7775260 (Version "2.0.0") with only the three dataset creators (Hugo Weissbart, Katerina Kandylaki, Tobias Reichenbach), removing unrelated author/preprint entries.
+  - Replaced unrelated ethics text with verified Imperial College Research Ethics Committee approval and informed consent from the associated publication Weissbart et al. (2020, doi:10.1162/jocn_a_01467).
+  - Documented the 13 source HDF5 files to 195 BIDS runs conversion (13 participants x 15 story-aligned audiobook trials AUNP01-08, BROP01-03, FLOP01-04) in README and .nemar/metadata.json, scrubbed unchanged-signal boilerplate, and added .gitattributes.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
