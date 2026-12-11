@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for 'Cortical Tracking of Surprisal during Continuous Speech Comprehension'",
-  "description": "This dataset contains continuous EEG recordings from 13 participants who listened to audiobook stories, collected to study cortical tracking of word surprisal during natural speech comprehension. Recordings were made with 63 channels at 1000 Hz using a Brain Products system. Each participant's data are split into 15 story-aligned runs, giving 195 BIDS-formatted recordings.",
-  "methods_description": "Participants listened to 15 continuous audiobook story trials while EEG was recorded from 63 channels at 1000 Hz with a Brain Products system. The original per-participant HDF5 archives were converted to BrainVision format with MNE-BIDS, split along stimulus boundaries into runs, without filtering or re-referencing.",
+  "description": "Raw EEG recordings from 13 participants listening to continuous audiobook speech, collected to study cortical tracking of word-level surprisal during natural speech comprehension. The data comprise 195 continuous 63-channel EEG recordings (15 story trials per participant) sampled at 1000 Hz. This is a BIDS conversion of the Zenodo v2.0.0 release.",
+  "methods_description": "63-channel Brain Products EEG was recorded at 1000 Hz while participants listened to 15 continuous audiobook story trials. Source HDF5 files were split along stimulus-aligned boundaries into 15 runs per participant and converted to BrainVision format with MNE-BIDS, without filtering or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,13 @@
       "term": "surprisal"
     },
     {
+      "term": "cortical tracking"
+    },
+    {
       "term": "continuous speech"
     },
     {
-      "term": "audiobook"
-    },
-    {
-      "term": "cortical tracking"
+      "term": "language processing"
     }
   ],
   "related_identifiers": [
@@ -68,7 +68,7 @@
     {
       "identifier": "10.5281/zenodo.7086167",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -89,5 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "24ba82ecdbb1ccbde73b88c199a7aba5fa2b3ddf25ed8ecb7711bfbe02850cc5"
+  "source_hash": "ceecdd9ae67a4055b5852361532b34fb171a88d6a887d2b5afbb74bdc1dfb528"
 }
