@@ -30,5 +30,6 @@
     "https://doi.org/10.5281/zenodo.7775260",
     "https://doi.org/10.1162/jocn_a_01467"
   ],
-  "HowToAcknowledge": "Please cite Zenodo v2.0.0 (Weissbart, H., Kandylaki, K., & Reichenbach, T., https://doi.org/10.5281/zenodo.7775260, Version 2.0.0) and Weissbart, H., Kandylaki, K. D., & Reichenbach, T. (2020), \"Cortical Tracking of Surprisal during Continuous Speech Comprehension\", Journal of Cognitive Neuroscience 32(1):155-166 (https://doi.org/10.1162/jocn_a_01467)."
+  "HowToAcknowledge": "Please cite Zenodo v2.0.0 (Weissbart, H., Kandylaki, K., & Reichenbach, T., https://doi.org/10.5281/zenodo.7775260, Version 2.0.0) and Weissbart, H., Kandylaki, K. D., & Reichenbach, T. (2020), \"Cortical Tracking of Surprisal during Continuous Speech Comprehension\", Journal of Cognitive Neuroscience 32(1):155-166 (https://doi.org/10.1162/jocn_a_01467).",
+  "DatasetDOI": "10.82901/nemar.nm001111"
 }
